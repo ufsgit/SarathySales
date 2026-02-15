@@ -1,0 +1,115 @@
+<app-user-nav></app-user-nav>
+
+<div class="page-container">
+    <div class="report-header">
+        <div class="title-section">
+            <h1>Stock Report</h1>
+        </div>
+        <button class="header-excel-btn">EXCEL</button>
+    </div>
+
+    <div class="filters-container">
+        <div class="filter-row">
+            <label>Branch</label>
+            <select class="form-control" disabled>
+                <option>SARATHY KOLLAM KTM (13177)</option>
+            </select>
+        </div>
+        <div class="filter-row">
+            <label>Search Option</label>
+            <select class="form-control">
+                <option>Custom Date</option>
+                <option>Month to Date</option>
+                <option>Previous Month</option>
+                <option>Year to Date</option>
+                <option>Previous Year</option>
+            </select>
+        </div>
+        <div class="date-row">
+            <div class="date-group">
+                <label>Date From</label>
+                <div class="date-input">
+                    <input type="date">
+                </div>
+            </div>
+            <div class="date-group">
+                <label>Date To</label>
+                <div class="date-input">
+                    <input type="date">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-controls">
+        <div class="left-controls">
+            <button class="control-btn">CSV</button>
+            <button class="control-btn">Excel</button>
+        </div>
+        <div class="right-controls">
+            <span>Show</span>
+            <select>
+                <option>10</option>
+                <option>25</option>
+                <option>50</option>
+                <option>800</option>
+            </select>
+            <span>entries</span>
+        </div>
+    </div>
+
+    <div class="table-scroll-container">
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Vehicle Name</th>
+                    <th>Vehicle Code</th>
+                    <th>Branch Name</th>
+                    <th>Opening Stock</th>
+                    <th>Purchase</th>
+                    <th>Sales</th>
+                    <th>Branch Transfer</th>
+                    <th>Stock</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Placeholder rows from image to show structure, though user said no data needed, 
+                     but having a few empty rows looks weird. I'll stick to empty state 
+                     or generic placeholder as "No matching records found" is standard.
+                     Wait, the image HAS data. But user said "no need no data in the images".
+                     So I will put the "No matching records found" empty state. -->
+                <tr class="empty-state">
+                    <td colspan="8">No matching records found</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="pagination-section">
+        <div class="paging-controls">
+            <button class="page-btn text-btn" disabled>Previous</button>
+            <button class="page-btn text-btn" disabled>Next</button>
+        </div>
+    </div>
+
+    <div class="footer-totals">
+        <div class="total-item">
+            <label>Total Sales</label>
+            <input type="text" value="0" readonly>
+        </div>
+        <div class="total-item">
+            <label>Total Branch Transfer</label>
+            <input type="text" value="0" readonly>
+        </div>
+        <div class="total-item">
+            <label>Current Stock</label>
+            <input type="text" value="0" readonly>
+        </div>
+        <div class="total-item">
+            <label>Total Purchase</label>
+            <input type="text" value="0" readonly>
+        </div>
+    </div>
+</div>
+
+<app-user-footer></app-user-footer>

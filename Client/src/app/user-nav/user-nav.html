@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarathy Motors Dashboard</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons (font-awesome or similar placeholder, using inline SVGs for accuracy) -->
+    <link rel="stylesheet" href="user-nav.css" />
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <!-- Simple Orange Square Icon representation -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="24" rx="4" fill="#FF5A00" />
+                        <path d="M7 12L10 15L17 8" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <span class="logo-text">SARATHY<span>MOTORS</span></span>
+            </div>
+        </div>
+
+        <div class="mobile-menu-btn" (click)="toggleMenu()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </div>
+
+        <nav class="nav-links" [class.active]="menuOpen">
+            <a routerLink="/user-home" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+
+            <div class="nav-item-dropdown">
+                <div class="dropdown-trigger">
+                    <span>Transactions</span>
+                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                        <path d="M1 1L5 5L9 1" stroke="#666" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="dropdown-menu">
+                    <a routerLink="/money-receipt" routerLinkActive="active">Money Receipt</a>
+                    <a routerLink="/pay-slip" routerLinkActive="active">Pay Slip</a>
+                    <a routerLink="/gate-pass" routerLinkActive="active">Gate Pass</a>
+                    <a routerLink="/proforma-invoice" routerLinkActive="active">Proforma Invoice</a>
+                    <a routerLink="/purchase-invoice" routerLinkActive="active">Purchase Invoice</a>
+                    <a routerLink="/purchase-upload" routerLinkActive="active">Purchase Invoice Upload</a>
+                    <a routerLink="/sales-invoice" routerLinkActive="active">Sales Invoice</a>
+                    <a routerLink="/branch-transfer" routerLinkActive="active">Branch Transfer</a>
+                </div>
+            </div>
+
+            <div class="nav-item-dropdown">
+                <div class="dropdown-trigger">
+                    <span>Previous Transaction</span>
+                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                        <path d="M1 1L5 5L9 1" stroke="#666" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="dropdown-menu">
+                    <a routerLink="/previous-money-receipt" routerLinkActive="active">Money Receipt</a>
+                    <a routerLink="/previous-pay-slip" routerLinkActive="active">Pay Slip</a>
+                    <a routerLink="/previous-gate-pass" routerLinkActive="active">Gate Pass</a>
+                    <a routerLink="/previous-proforma-invoice" routerLinkActive="active">Proforma Invoice</a>
+                    <a routerLink="/previous-purchase-invoice" routerLinkActive="active">Purchase Invoice</a>
+                    <a routerLink="/previous-sales-invoice" routerLinkActive="active">Sales Invoice</a>
+                    <a routerLink="/previous-branch-transfer" routerLinkActive="active">Branch Transfer</a>
+                </div>
+            </div>
+
+            <a routerLink="/vehicle-enquiry" routerLinkActive="active">Find Vehicle</a>
+
+            <div class="nav-item-dropdown">
+                <div class="dropdown-trigger">
+                    <span>Reports</span>
+                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                        <path d="M1 1L5 5L9 1" stroke="#666" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="dropdown-menu">
+                    <a routerLink="/reports-proforma-invoice" routerLinkActive="active">Proforma Invoice</a>
+                    <a routerLink="/reports-stock-verification" routerLinkActive="active">Stock Verification</a>
+                    <a routerLink="/report-stock-splitup" routerLinkActive="active">Stock Splitup</a>
+                    <a routerLink="/report-purchase-report" routerLinkActive="active">Purchase Report</a>
+                    <a routerLink="/report-sales-report" routerLinkActive="active">Sales Report</a>
+                    <a routerLink="/reports-payslip" routerLinkActive="active">Payslip Report</a>
+                    <a routerLink="/reports-money-receipt" routerLinkActive="active">Money Receipt Report</a>
+                    <a routerLink="/report-branch-transfer" routerLinkActive="active">Branch Transfer Report</a>
+                </div>
+            </div>
+
+            <div class="nav-item-dropdown">
+                <div class="dropdown-trigger">
+                    <span>VSI Bill</span>
+                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                        <path d="M1 1L5 5L9 1" stroke="#666" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="dropdown-menu">
+                    <a routerLink="/vsi-invoice" routerLinkActive="active">VSI Bill</a>
+                    <a routerLink="/vsi-list" routerLinkActive="active">List Previous Bill</a>
+                    <a routerLink="/vsi-report" routerLinkActive="active">VSI Report</a>
+                </div>
+            </div>
+
+            <div class="nav-item-dropdown">
+                <div class="dropdown-trigger">
+                    <span>My Profile</span>
+                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                        <path d="M1 1L5 5L9 1" stroke="#666" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="dropdown-menu">
+                    <a routerLink="/myprofile-changepassword" routerLinkActive="active">Change Password</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="header-right">
+            <div class="search-box">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="search-icon">
+                    <circle cx="11" cy="11" r="8" stroke="#999" stroke-width="2" />
+                    <path d="M21 21L16.65 16.65" stroke="#999" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="text" placeholder="Search system..." />
+            </div>
+            <div class="user-profile">
+                <div class="avatar">AD</div>
+                <span class="username">Admin</span>
+                <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                    <path d="M1 1L5 5L9 1" stroke="#666" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+    </header>
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+@import '../reports-proforma-invoice/reports-proforma-invoice.css';
+/* Inherit styles from proforma invoice since they are identical */
+
+/* Any specific overrides if needed */
+.report-header {
+    background-color: white;
+    color: black;
+    font-size: 24;
+    font-weight: 500;
+
+}
+
+
+.table-scroll-container th,
+.table-scroll-container td {
+    text-align: center;
+    /* Generally stock reports center values */
+}

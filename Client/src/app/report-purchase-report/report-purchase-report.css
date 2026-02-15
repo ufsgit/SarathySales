@@ -1,0 +1,24 @@
+@import '../reports-proforma-invoice/reports-proforma-invoice.css';
+
+/* Custom styles like dropdown in th */
+.th-select {
+    width: 100%;
+    padding: 2px;
+    border: 1px solid #ccc;
+    font-size: 11px;
+}
+
+.report-header {
+    background-color: white;
+    color: rgb(0, 0, 0);
+
+    font-size: 24;
+    font-weight: 500;
+
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}

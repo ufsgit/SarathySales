@@ -1,0 +1,87 @@
+<app-user-nav></app-user-nav>
+
+<div class="page-container">
+    <div class="page-header">
+        <h1>Previous Money Receipts <span class="subtitle">(Vehicle)</span></h1>
+
+        <div class="controls-area">
+            <div class="search-box">
+                <i class="search-icon">🔍</i>
+                <input type="text" placeholder="Search receipts..." />
+            </div>
+
+            <div class="entries-selector">
+                <span>Show</span>
+                <select>
+                    <option value="10">10</option>
+                    <option value="25">25</option>
+                    <option value="50">50</option>
+                    <option value="100">100</option>
+                </select>
+                <span>entries</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table class="modern-table">
+            <thead>
+                <tr>
+                    <th>Sl:No</th>
+                    <th>Customer Details</th>
+                    <th>Branch</th>
+                    <th>Receipt Date</th>
+                    <th>Receipt No</th>
+                    <th>Reference</th>
+                    <th>Payment Type</th>
+                    <th>Reason</th>
+                    <th>Total Amount</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Placeholder for empty state or loop -->
+                <tr class="empty-state">
+                    <td colspan="10">
+                        <div class="no-data">
+                            <span class="icon">📂</span>
+                            <p>No data available in table</p>
+                        </div>
+                    </td>
+                </tr>
+                <!-- Example Row -->
+                <!--
+                <tr>
+                    <td>1</td>
+                    <td>
+                        <div class="customer-info">
+                            <span class="name">John Doe</span>
+                            <span class="contact">+91 9876543210</span>
+                        </div>
+                    </td>
+                    <td>Kollam</td>
+                    <td>2023-10-25</td>
+                    <td>REC-001</td>
+                    <td>REF-123</td>
+                    <td><span class="badge cash">Cash</span></td>
+                    <td>Advance</td>
+                    <td class="amount">₹ 5,000.00</td>
+                    <td>
+                        <button class="action-btn view">👁️</button>
+                    </td>
+                </tr>
+                -->
+            </tbody>
+        </table>
+    </div>
+
+    <div class="pagination-area">
+        <span class="showing-text">Showing 0 to 0 of 0 entries</span>
+        <div class="pagination-controls">
+            <button class="page-btn" disabled>Previous</button>
+            <button class="page-btn" disabled>Next</button>
+        </div>
+    </div>
+</div>
+
+<app-user-footer></app-user-footer>

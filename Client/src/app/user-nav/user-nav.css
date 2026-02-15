@@ -1,0 +1,291 @@
+:root {
+    --primary-orange: #ff5a00;
+    --primary-black: #000000;
+    --bg-light: #f5f6fa;
+    --white: #ffffff;
+    --border-color: #ededed;
+    --text-dark: #111111;
+    --text-gray: #6b7280;
+    --text-light-gray: #9ca3af;
+
+    --shadow-card: 0 5px 20px rgba(0, 0, 0, 0.03);
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: #ffffff;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: -0.5px;
+    font-style: italic;
+    color: var(--text-dark);
+}
+
+.logo-text span {
+    color: var(--primary-orange);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a,
+.nav-item-dropdown {
+    text-decoration: none;
+    color: #4b5563;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s;
+}
+
+.nav-links a.active,
+.nav-links a:hover,
+.nav-item-dropdown:hover {
+    color: var(--primary-orange);
+}
+
+/* Dropdown Styles */
+.nav-item-dropdown {
+    position: relative;
+    height: 100%;
+    padding: 10px 0;
+    /* Add touch target area */
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    min-width: 220px;
+    padding: 8px 0;
+    z-index: 1000;
+    border: 1px solid #eee;
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+.nav-item-dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 20px;
+    color: #4b5563;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s;
+    white-space: nowrap;
+    border-bottom: 1px solid #f8f8f8;
+}
+
+.dropdown-menu a:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu a:hover {
+    background: #fff5ec;
+    color: var(--primary-orange);
+    padding-left: 24px;
+    /* Slide effect */
+}
+
+.dropdown-trigger {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.search-box {
+    background: #f3f4f6;
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 240px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 13px;
+    width: 100%;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding-left: 10px;
+    border-left: 1px solid #eee;
+}
+
+.user-profile .avatar {
+    width: 34px;
+    height: 34px;
+    background-color: #ffebd6;
+    color: var(--primary-orange);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.user-profile .username {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Responsive Mobile Menu Button */
+.mobile-menu-btn {
+    display: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* Tablet & Mobile Responsiveness */
+@media (max-width: 768px) {
+    .header {
+        padding: 0 20px;
+        position: relative;
+    }
+
+    .logo-text,
+    .search-box,
+    .user-profile span {
+        display: none;
+        /* Hide auxiliary elements on mobile */
+    }
+
+    .header-left {
+        gap: 16px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    /* Mobile Menu */
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        /* Hidden by default */
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        gap: 0;
+        z-index: 999;
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+
+    .nav-links.active {
+        display: flex;
+        animation: fadeIn 0.3s ease;
+    }
+
+    .nav-links a,
+    .nav-item-dropdown {
+        padding: 16px 0;
+        border-bottom: 1px solid #f3f4f6;
+        width: 100%;
+        justify-content: space-between;
+        /* Arrow to right */
+    }
+
+    .nav-item-dropdown {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+    }
+
+    .dropdown-trigger {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0;
+    }
+
+    /* Show dropdowns relative in mobile */
+    .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        border: none;
+        padding-left: 16px;
+        width: 100%;
+        display: none;
+        /* JS interaction usually needed for click toggle on mobile, reusing hover for simplicity unless clicked */
+    }
+
+    /* Enable hover for mobile touch or ensure it expands */
+    .nav-item-dropdown:hover .dropdown-menu,
+    .nav-item-dropdown:active .dropdown-menu {
+        display: block;
+        background: #f9fafb;
+    }
+}

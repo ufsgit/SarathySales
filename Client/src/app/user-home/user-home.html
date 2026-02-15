@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarathy Motors Dashboard</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons (font-awesome or similar placeholder, using inline SVGs for accuracy) -->
+    <link rel="stylesheet" href="user-home.css" />
+</head>
+
+<body>
+
+    <header>
+        <app-user-nav />
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-container">
+
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <!-- Background Image Placeholder (CSS handled) -->
+            <div class="hero-overlay">
+                <div class="badge-orange">⚡ READY TO RACE</div>
+                <h1>DASHBOARD <span>OPERATIONAL</span></h1>
+                <p>Welcome back, Admin. Manage your inventory, transactions, and sales performance with high-precision
+                    tools.</p>
+
+                <div class="hero-actions">
+                    <button class="btn-orange">
+                        NEW TRANSACTION <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            style="margin-left:6px;">
+                            <path d="M12 5V19M5 12H19" stroke="white" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <button class="btn-glass">VIEW REPORTS</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS GRID -->
+        <section class="stats-grid">
+            <!-- Card 1 -->
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="icon-box orange-light">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="5" width="20" height="14" rx="2" stroke="#FF5A00" stroke-width="2" />
+                            <path
+                                d="M12 12C13.6569 12 15 10.6569 15 9C15 7.34315 13.6569 6 12 6C10.3431 6 9 7.34315 9 9C9 10.6569 10.3431 12 12 12Z"
+                                stroke="#FF5A00" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="badge-pill orange-bg">+12.4%</span>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">TOTAL SALES TODAY</span>
+                    <span class="stat-value">₹8,45,200</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="icon-box gray-light">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 16V4M7 4L3 8M7 4L11 8M17 8V20M17 20L21 16M17 20L13 16" stroke="#666"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <span class="badge-pill gray-bg">Active</span>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">ACTIVE TRANSACTIONS</span>
+                    <span class="stat-value">24</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="icon-box orange-light">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M20 7L12 3L4 7M20 7L12 11M20 7V17L12 21M12 11L4 7M12 11V21M4 7V17L12 21"
+                                stroke="#FF5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <!-- Progress Bar mini -->
+                    <div class="mini-progress">
+                        <div class="bar-fill"></div>
+                    </div>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">INVENTORY STATUS</span>
+                    <span class="stat-value">88%</span>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="icon-box gray-light">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="4" width="18" height="18" rx="2" stroke="#666" stroke-width="2" />
+                            <path d="M16 2V6M8 2V6M3 10H21" stroke="#666" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <span class="badge-pill red-bg">ACTION</span>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">PENDING APPROVALS</span>
+                    <span class="stat-value">07</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTTOM CONTENT (Transactions & Sidebar) -->
+        <section class="bottom-grid">
+
+            <!-- Transactions Table -->
+            <div class="card transactions-panel">
+                <div class="card-header">
+                    <h3>RECENT TRANSACTIONS</h3>
+                    <a href="#" class="view-all">VIEW ALL</a>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TRANSACTION ID</th>
+                                <th>VEHICLE / TYPE</th>
+                                <th>STATUS</th>
+                                <th class="text-right">AMOUNT</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="bold-id">#TR-89420</td>
+                                <td class="vehicle-info">Duke 390 / Sales</td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td class="text-right bold-amt">₹3,45,000</td>
+                            </tr>
+                            <tr>
+                                <td class="bold-id">#TR-89421</td>
+                                <td class="vehicle-info">RC 200 / Proforma</td>
+                                <td><span class="status-badge processing">Processing</span></td>
+                                <td class="text-right bold-amt">₹2,15,500</td>
+                            </tr>
+                            <tr>
+                                <td class="bold-id">#TR-89422</td>
+                                <td class="vehicle-info">Adventure 250 / Gate Pass</td>
+                                <td><span class="status-badge transit">In Transit</span></td>
+                                <td class="text-right bold-amt">₹0.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <app-user-footer />
+
+</body>
+
+</html>

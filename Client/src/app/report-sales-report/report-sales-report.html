@@ -1,0 +1,102 @@
+<app-user-nav></app-user-nav>
+
+<div class="page-container">
+    <div class="report-header">
+        <div class="title-section">
+            <h1>List Sales Report</h1>
+        </div>
+        <button class="header-excel-btn">EXCEL</button>
+    </div>
+
+    <div class="filters-container">
+        <div class="filter-row">
+            <label>Branch</label>
+            <select class="form-control" disabled>
+                <option>SARATHY KOLLAM KTM (13177)</option>
+            </select>
+        </div>
+        <div class="filter-row">
+            <label>Search Option</label>
+            <select class="form-control">
+                <option>Custom Date</option>
+                <option>Month to Date</option>
+                <option>Previous Month</option>
+                <option>Year to Date</option>
+                <option>Previous Year</option>
+            </select>
+        </div>
+        <div class="date-row">
+            <div class="date-group">
+                <label>Date From</label>
+                <div class="date-input">
+                    <input type="date">
+                </div>
+            </div>
+            <div class="date-group">
+                <label>Date To</label>
+                <div class="date-input">
+                    <input type="date">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-controls">
+        <div class="left-controls">
+            <button class="control-btn">CSV</button>
+            <button class="control-btn">Excel</button>
+        </div>
+        <div class="right-controls">
+            <span>Show</span>
+            <select>
+                <option>10</option>
+                <option>25</option>
+            </select>
+            <span>entries</span>
+        </div>
+    </div>
+
+    <div class="table-scroll-container">
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Invoice No</th>
+                    <th>Invoice Date</th>
+                    <th>Branch Name</th>
+                    <th>
+                        <select class="th-select">
+                            <option>--Select Vehicle Code--</option>
+                        </select>
+                    </th>
+                    <th>Vehicle Code</th>
+                    <th>Customer Name</th>
+                    <th>Address</th>
+                    <th>Pincode</th>
+                    <th>Mobile No</th>
+                    <th>Father/Hus/Son</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="empty-state">
+                    <td colspan="10">No matching records found</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="pagination-section">
+        <div class="paging-controls">
+            <button class="page-btn text-btn" disabled>Previous</button>
+            <button class="page-btn text-btn" disabled>Next</button>
+        </div>
+    </div>
+
+    <div class="footer-totals">
+        <div class="total-item">
+            <label>Total Invoice Amount</label>
+            <input type="text" value="0.00" readonly>
+        </div>
+    </div>
+</div>
+
+<app-user-footer></app-user-footer>
